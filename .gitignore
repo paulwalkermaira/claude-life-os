@@ -1,0 +1,11 @@
+# Your personal data stays local: once you start using the template,
+# uncomment these lines so your real boards and notes are never pushed.
+# Organizer/Days/*
+# Organizer/Weeks/*
+# Study/Prep/*
+# Study/Feedback/*
+
+.obsidian/
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
